@@ -1,0 +1,20 @@
+{
+  "name": "samjhauta",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "record": "node --env-file-if-exists=.env scripts/record.mjs"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "playwright-core": "1.66.1"
+  },
+  "dependencies": {
+    "fflate": "0.8.4"
+  }
+}
