@@ -16,7 +16,3 @@ Vision reads the English draft. Bulbul asks the question and speaks the clarific
 
 The Node.js backend sends the draft to Vision and the Tamil audio to Saaras, then passes both texts to 105B and Prism.  
 The app checks the figures against the clause, calculates the monthly instalment and sends a Tamil explanation to Bulbul.
-
-## 5. Recording
-
-[Watch the 15-second demo](Samjhauta.mp4). The app replays actual Sarvam results for a fictional draft and a synthetic Tamil reply.
