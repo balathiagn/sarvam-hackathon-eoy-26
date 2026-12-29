@@ -1,0 +1,94 @@
+Interface language
+Change interface language
+Voice language
+Choose your interface language
+Answer
+Question
+Page
+of
+days
+month
+months
+total
+each
+per month
+clarified
+matched
+open
+unseen
+Different from draft
+Not reviewed
+Unclear
+Payment
+Deadline
+Responsibility
+Waiver
+Penalty
+Condition
+Duration
+Other
+Close
+Review language
+One-time payment
+Save
+Download
+No speech detected. Check your microphone and speak for a few seconds.
+Sarvam is busy or the rate limit was reached. Try in a minute.
+Could not finish this step. Check the connection and retry.
+Check your Sarvam key and model access.
+PDF export requires Google Chrome on the server. You can also print the report.
+Check the supplied data and try again.
+Could not generate this explanation in your language. Try again.
+The explanation could not be linked to the source. Try again.
+No source passages could be verified. Try a clearer document or a shorter excerpt.
+Local scan failed. Install Tesseract with this language or upload a searchable PDF. No image was sent to Sarvam.
+Identifiers masked before analysis
+The saved copy omits the original file.
+The app received your recording, but Sarvam could not transcribe it. Try again or use Type answer.
+Review wording
+Not found
+Your answer
+Pronunciation
+One more time
+New
+Example
+Start over
+Standard
+Simple
+Read more
+Play
+Pause
+Unable to read this file.
+You said
+Playback failed. Select Listen to try again.
+Voice review
+Search passages
+Review clause
+Document language
+File too large
+Extracted clauses
+Verifying
+Check your understanding
+Open
+Continue
+Back
+Next
+Age
+Summary
+Part paid
+Paid
+Overdue
+Pending
+Payment terms
+Due dates
+Proof of payment
+Late payment
+Wage claims covered
+Scope of settlement
+Exclusions
+Without a receipt, what record could show whether each payment arrived?
+When is this one-time fee due, and how is the delay recorded?
+What happens when a payment falls on a bank holiday?
+What happens if I need the original monthly amount to meet my expenses?
+The original review, personal notes and receipts are stored on this device.
+Could not load this language. Try again.

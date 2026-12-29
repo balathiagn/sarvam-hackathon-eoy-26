@@ -1,0 +1,280 @@
+.review-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+  align-items: center;
+  padding: 10px;
+  background: var(--soft);
+  border-radius: 16px;
+  min-width: 0;
+}
+.review-tools > .btn {
+  background: var(--card);
+  min-height: 40px;
+  padding: 8px 13px;
+  font-size: 0.91rem;
+}
+.review-tools > .btn:hover {
+  border-color: var(--brand);
+}
+.experiment,
+.evidence {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--soft);
+  overflow-wrap: anywhere;
+}
+.evidence {
+  font-size: 0.92rem;
+  gap: 5px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.experiment label {
+  display: block;
+  font-weight: 550;
+}
+.experiment label b {
+  float: right;
+}
+.experiment input[type='range'] {
+  display: block;
+  width: 100%;
+  accent-color: var(--brand);
+  margin-top: 10px;
+}
+dialog:has(.experiment) {
+  width: min(94%, 680px);
+}
+fieldset {
+  min-inline-size: 0;
+}
+.review-tools[disabled] {
+  opacity: 0.65;
+  pointer-events: none;
+}
+@media (max-width: 620px) {
+  .review-tools > .btn {
+    flex: auto;
+    padding: 8px;
+    font-size: 0.86rem;
+  }
+}
+.levels {
+  display: grid;
+  gap: 12px;
+  line-height: 1.75;
+}
+.levels .line {
+  gap: 5px;
+}
+.pick {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  padding: 10px;
+  width: 100%;
+}
+.map-list section {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+.map-list section button {
+  width: 100%;
+  text-align: left;
+}
+.map-list section strong {
+  display: block;
+}
+.map-list section button span:first-child {
+  flex: 1;
+  min-width: 115px;
+}
+.map-list section details {
+  margin-top: 8px;
+}
+.retry-line {
+  margin-bottom: 14px;
+  padding: 10px 16px;
+  background: var(--peach);
+  border-radius: 15px;
+}
+
+.locale-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+.locale-grid button {
+  padding: 13px;
+  text-align: left;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  line-height: 1.8;
+}
+.locale-grid button:hover,
+.locale-grid button[aria-pressed='true'] {
+  border-color: var(--brand);
+  background: var(--soft);
+  color: var(--brand);
+  font-weight: bold;
+}
+html:not(:lang(en)) :is(h1, h2, h3, .btn, .launch strong, nav, .eyebrow, .tag) {
+  font-family: var(--face);
+  letter-spacing: 0;
+  line-height: 1.65;
+}
+html:not(:lang(en)) .hero h1 {
+  font-size: clamp(1.75rem, 3vw, 3rem);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+html:not(:lang(en)) .hero h1 em {
+  font-style: normal;
+}
+html:not(:lang(en)) .hero-copy {
+  max-width: 57%;
+}
+html:not(:lang(en)) .hero .btn {
+  padding: 10px 14px;
+  font-size: 0.94rem;
+}
+html:not(:lang(en)) .launch strong {
+  font-size: 1.17rem;
+}
+html:not(:lang(en)) .btn,
+html:not(:lang(en)) .tag,
+html:not(:lang(en)) .workspace-head .line button {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+html:not(:lang(en)) .workspace-head .line,
+html:not(:lang(en)) .workspace-head {
+  flex-wrap: wrap;
+}
+html:not(:lang(en))
+  :is(.samples button, .launch, .panel, .medium, .dialog-body) {
+  overflow-wrap: anywhere;
+}
+html:not(:lang(en)) .nav {
+  gap: 8px;
+}
+html:not(:lang(en)) nav {
+  gap: 12px;
+}
+html:not(:lang(en)) .split {
+  flex-wrap: wrap;
+}
+html:not(:lang(en)) .figGrid strong {
+  flex-wrap: wrap;
+}
+html:not(:lang(en)) .bar > span {
+  width: 100px;
+}
+@media (max-width: 1050px) {
+  html:not(:lang(en)) nav button {
+    font-size: 0.82rem;
+  }
+}
+@media (max-width: 680px) {
+  html:not(:lang(en)) .hero-copy {
+    max-width: 100%;
+  }
+  html:not(:lang(en)) .hero h1 {
+    font-size: 1.65rem;
+  }
+  html:not(:lang(en)) nav button {
+    font-size: 0.78rem;
+  }
+  html:not(:lang(en)) .tabs button {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  html:not(:lang(en)) .figGrid {
+    display: grid;
+  }
+  html:not(:lang(en)) .launch .line {
+    flex-shrink: 1;
+  }
+}
+@media (max-width: 420px) {
+  .options .icon {
+    width: 30px;
+    padding-inline: 3px;
+  }
+  .wordmark {
+    font-size: 1.22rem;
+    gap: 5px;
+  }
+  .options select {
+    max-width: 95px;
+  }
+}
+@media (max-width: 355px) {
+  .wordmark svg {
+    display: none;
+  }
+  .options .icon {
+    width: 26px;
+  }
+}
+.ledger {
+  display: grid;
+  gap: 13px;
+}
+.ledger > * {
+  min-width: 0;
+}
+.ledger-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+.ledger-head div {
+  padding: 10px 15px;
+  font-size: 0.875rem;
+  background: var(--soft);
+  border-radius: 12px;
+}
+.ledger-head div:last-child {
+  background: var(--peach);
+  color: var(--warm);
+}
+.ledger-head strong {
+  display: block;
+  font-size: 1.4rem;
+  letter-spacing: -0.02em;
+}
+.ledger progress {
+  width: 100%;
+  height: 8px;
+}
+.ledger small {
+  display: block;
+}
+.ledger .pick {
+  background: var(--card);
+  margin-top: 5px;
+}
+.ledger label {
+  min-width: 0;
+}
+.pay-list {
+  max-height: 35vh;
+  overflow-y: auto;
+}
+.pay-list > div {
+  padding: 10px 4px;
+  border-top: 1px solid var(--line);
+}
+.pay-list > div > div {
+  flex: 1;
+  min-width: 120px;
+}
+dialog:has(.ledger) {
+  width: min(640px, 94%);
+}
