@@ -1,0 +1,48 @@
+[
+  {
+    "title": "Payment terms",
+    "before": "The Employer shall pay ₹72,000 in six equal monthly instalments towards full and final settlement of the specified wage claims.",
+    "after": "The Employer shall pay ₹80,000 in eight equal monthly instalments towards full and final settlement of the specified wage claims.",
+    "en": "The total rises from ₹72,000 to ₹80,000. Payments stretch from six to eight months, so each monthly payment drops from ₹12,000 to ₹10,000.",
+    "ta": "மொத்தத் தொகை எழுபத்திரண்டாயிரம் ரூபாயிலிருந்து எண்பதாயிரம் ரூபாயாக உயர்கிறது. ஆனால் ஆறு தவணைகள் எட்டாக மாறுவதால், மாதம் பன்னிரண்டாயிரத்துக்குப் பதிலாகப் பத்தாயிரம் ரூபாய்தான் கிடைக்கும்.",
+    "hi": "कुल रकम बहत्तर हज़ार से बढ़कर अस्सी हज़ार रुपये हुई। अब छह की जगह आठ किस्तें हैं। इसलिए हर महीने बारह हज़ार की जगह दस हज़ार रुपये मिलेंगे।",
+    "lawyer": "What happens if I need the original monthly amount to meet my expenses?"
+  },
+  {
+    "title": "Due dates",
+    "before": "The Employer shall transfer each instalment to the Worker’s nominated bank account on the fifth day of each month, starting on 5 January 2027 and ending on 5 June 2027.",
+    "after": "The Employer shall transfer each instalment to the Worker’s nominated bank account on the tenth day of each month, starting on 10 January 2027 and ending on 10 August 2027.",
+    "en": "Payment moves from the fifth to the tenth of each month. The last instalment moves from 5 June to 10 August 2027.",
+    "ta": "பணம் வரும் தேதி ஒவ்வொரு மாதமும் ஐந்தாம் தேதியிலிருந்து பத்தாம் தேதிக்கு மாறுகிறது. கடைசித் தவணை ஜூன் ஐந்துக்குப் பதிலாக ஆகஸ்ட் பத்தாம் தேதி, இரண்டாயிரத்து இருபத்தேழில் வரும்.",
+    "hi": "भुगतान अब हर महीने पाँच की जगह दस तारीख को होगा। आखिरी किस्त पाँच जून की जगह दस अगस्त दो हज़ार सत्ताईस को मिलेगी।",
+    "lawyer": "What happens when a payment falls on a bank holiday?"
+  },
+  {
+    "title": "Proof of payment",
+    "before": "The Employer shall give the Worker a transfer receipt after each payment.",
+    "en": "The revised draft removes the requirement to give the worker a receipt after every payment.",
+    "ta": "ஒவ்வொரு தவணைக்கும் தொழிலாளிக்குப் பணம் செலுத்திய ரசீது தர வேண்டும் என்ற நிபந்தனை புதிய வரைவில் நீக்கப்பட்டுள்ளது.",
+    "hi": "हर भुगतान के बाद कर्मचारी को रसीद देने की शर्त नए मसौदे से हटा दी गई है।",
+    "lawyer": "Without a receipt, what record could show whether each payment arrived?"
+  },
+  {
+    "title": "Late payment",
+    "after": "If an instalment is more than seven calendar days late, the Employer shall pay the Worker a one-time late fee of ₹500 for that instalment.",
+    "en": "A new term requires the employer to pay the worker ₹500 once for each instalment more than seven calendar days late.",
+    "ta": "புதிய நிபந்தனை சேர்க்கப்பட்டுள்ளது. ஒரு தவணை ஏழு நாட்களுக்கு மேல் தாமதமானால், அந்தத் தவணைக்கு ஒருமுறை ஐந்நூறு ரூபாயை முதலாளி தொழிலாளிக்குக் கொடுக்க வேண்டும்.",
+    "hi": "एक नई शर्त जुड़ी है। किसी किस्त में सात दिन से ज़्यादा देर होने पर नियोक्ता उस किस्त के लिए कर्मचारी को एक बार पाँच सौ रुपये देगा।",
+    "lawyer": "When is this one-time fee due, and how is the delay recorded?"
+  },
+  {
+    "title": "Wage claims covered",
+    "same": "The Worker claims unpaid wages for construction work at the Employer’s Velachery site in Chennai from 1 August to 31 October 2026."
+  },
+  {
+    "title": "Scope of settlement",
+    "same": "The parties propose to treat the claims in clause 2 as settled once the Worker receives the full amount."
+  },
+  {
+    "title": "Exclusions",
+    "same": "This draft leaves claims for other periods and other types of work outside the settlement."
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "ta": ["Tamil", "தமிழ்", "gokul_ta_narration", "tamil"],
+  "hi": ["Hindi", "हिन्दी", "kavya_hi_conversational", "devanagari"],
+  "en": ["English", "English", "simran_en_customer", ""],
+  "te": ["Telugu", "తెలుగు", "kavitha_te_narration", "telugu"],
+  "kn": ["Kannada", "ಕನ್ನಡ", "chaitra_kn_narration", "kannada"],
+  "ml": ["Malayalam", "മലയാളം", "sreejith_ml_customer", "malayalam"],
+  "mr": ["Marathi", "मराठी", "neha_mr_narration", "devanagari"],
+  "bn": ["Bengali", "বাংলা", "arnab_bn_conversation", "bengali"],
+  "gu": ["Gujarati", "ગુજરાતી", "bhavik_gu_conversation", "gujarati"],
+  "pa": ["Punjabi", "ਪੰਜਾਬੀ", "harpreet_pa_narration", "gurmukhi"],
+  "or": ["Odia", "ଓଡ଼ିଆ", "debasish_or_narration", "oriya"]
+}

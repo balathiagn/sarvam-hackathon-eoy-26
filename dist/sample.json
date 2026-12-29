@@ -1,0 +1,21 @@
+{
+  "terms": {
+    "quote": "The employer shall pay ₹60,000 in six equal monthly instalments towards full and final settlement of the specified wage claims.",
+    "total": 60000,
+    "months": 6,
+    "monthly": 10000,
+    "final": true
+  },
+  "question": "மாதம் எவ்வளவு கிடைக்கும் என்று நினைக்கிறீர்கள்?",
+  "result": {
+    "monthly": 60000,
+    "total": 360000,
+    "months": 6,
+    "state": "different",
+    "explanation": "அறுபதாயிரம் ரூபாய் மொத்தத் தொகை. ஆறு மாதங்களுக்கு, மாதம் பத்தாயிரம் ரூபாய்.",
+    "basis": "monthly",
+    "transcript": "அடுத்த 6 மாதமும் எனக்கு மாதம் 60,000 கிடைக்கும்.",
+    "classification": "different"
+  },
+  "voiceModel": "bulbul:v4-pro"
+}

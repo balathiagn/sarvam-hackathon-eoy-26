@@ -7,14 +7,58 @@
   },
   "scripts": {
     "start": "node --env-file-if-exists=.env server.mjs",
-    "test": "node --test test/*.test.mjs",
-    "record": "node --env-file-if-exists=.env scripts/record.mjs"
+    "test": "node --test test/*.test.mjs && vitest run src",
+    "test:browser": "npm run build && node scripts/smoke.mjs",
+    "test:features": "npm run build && node scripts/features.mjs",
+    "test:features:live": "npm run build && node --env-file=.env scripts/features.mjs --live",
+    "test:languages": "node --env-file=.env scripts/check-languages.mjs",
+    "test:extended": "npm run build && node scripts/extended.mjs && node scripts/locales.mjs",
+    "test:coach": "npm run build && node --env-file=.env scripts/coach.mjs",
+    "test:live": "npm run build && node --env-file-if-exists=.env scripts/smoke.mjs --live",
+    "package:demo": "node scripts/package-demo.mjs",
+    "record:changes": "npm run build && node scripts/record-changes.mjs",
+    "record": "npm run build && node --env-file-if-exists=.env scripts/record.mjs",
+    "build": "tsc --noEmit && vite build",
+    "prestart": "npm run build"
   },
   "devDependencies": {
     "@ffmpeg-installer/ffmpeg": "1.1.0",
-    "playwright-core": "1.66.1"
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "5.2.0",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vitest": "4.1.12"
   },
   "dependencies": {
-    "fflate": "0.8.4"
+    "@fontsource-variable/dm-sans": "6.0.0",
+    "@fontsource-variable/newsreader": "6.0.1",
+    "@fontsource/noto-sans-bengali": "6.0.0",
+    "@fontsource/noto-sans-devanagari": "6.0.0",
+    "@fontsource/noto-sans-gujarati": "6.0.0",
+    "@fontsource/noto-sans-gurmukhi": "6.0.0",
+    "@fontsource/noto-sans-kannada": "6.0.0",
+    "@fontsource/noto-sans-malayalam": "6.0.0",
+    "@fontsource/noto-sans-oriya": "6.0.0",
+    "@fontsource/noto-sans-tamil": "6.0.0",
+    "@fontsource/noto-sans-telugu": "6.0.0",
+    "@radix-ui/react-slot": "1.5.6",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "express": "5.3.0",
+    "fflate": "0.8.4",
+    "idb": "8.0.4",
+    "lucide-react": "1.96.0",
+    "motion": "15.0.3",
+    "multer": "2.5.0",
+    "pdfjs-dist": "5.7.284",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "3.7.3"
   }
 }

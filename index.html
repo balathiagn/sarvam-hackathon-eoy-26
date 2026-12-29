@@ -1,16 +1,16 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Samjhauta | Understand before you sign</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f5f3ed;color:#192f30;font:18px/1.45 system-ui,sans-serif}main{max-width:1450px;margin:auto;padding:0 5%}header,footer,.row,.tools{display:flex;align-items:center;gap:16px}header{padding:26px 0;border-bottom:1px solid #d6d9d1}header b{font:700 35px Georgia;letter-spacing:-1.4px}header svg{background:#18574c;padding:9px;border-radius:14px}header span{color:#536766}button,label{cursor:pointer;border:1px solid #bccbc6;padding:12px 21px;border-radius:30px;font:600 16px system-ui;background:transparent;color:inherit}header label{margin-left:auto}button:hover,label:hover{filter:brightness(.92);background:#d5e8df}.primary{background:#15584d;color:white;border:0}.primary:hover{background:#124c41}.grid{display:grid;grid-template-columns:43fr 57fr;gap:24px;margin:30px 0 20px}article,section{border-radius:23px;padding:34px 36px;min-height:540px}article{background:#fffefa;border:1px solid #dcdcd4;display:flex;flex-direction:column}section{background:#103e38;color:#fcfaf2;display:flex;flex-direction:column;justify-content:center}small{font-size:14px;letter-spacing:1.9px;text-transform:uppercase;font-weight:680;color:#526f67}h1{font:normal 41px/1.12 Georgia;margin:26px 0 34px;letter-spacing:-1px}hr{border:0;border-top:1px solid #dce1db;width:100%;margin:0 0 22px}blockquote{font:25px/1.57 Georgia;margin:12px 0 24px}mark{background:#ffdf97;color:#263933;border-radius:4px}#law{font-size:17px;margin-top:auto;color:#30544e;padding:18px 0 0;border-top:1px solid #dce1db}section small{color:#a5e2c8}section h2{font-size:33px;line-height:1.5;font-weight:560;margin:18px 0 10px;letter-spacing:-.4px}#translation{color:#d2e6dd;font-size:23px;margin:0}.wave{display:flex;align-items:center;gap:5px;height:110px;margin:15px 0}.wave i{width:5px;background:#9ae4bd;border-radius:5px;height:14px;animation:bob .78s infinite alternate ease-in-out} @keyframes bob{to{height:var(--height)}}.reply i{background:#ffd082}#numbers{margin:16px 0 4px;display:grid;grid-template-columns:1fr 1fr;gap:13px}#numbers div{background:#24534a;border-radius:15px;padding:18px;color:#fce0aa;font-size:17px}#numbers div+div{background:#cdf1db;color:#123c34}#numbers strong{display:block;font-size:35px;line-height:1.4;letter-spacing:-1px}#numbers span{display:block;font-size:16px}section .correction{font-size:23px;line-height:1.55}#prompt{font-size:20px;color:#c1e8d8;margin-top:20px}.tools{flex-wrap:wrap;gap:12px}.tools p{margin:0 0 0 auto;color:#53716b;font-size:16px}footer{font-size:14px;color:#526763;justify-content:space-between;margin:22px 0}#message{color:#97481d}button:disabled{opacity:.55;cursor:wait}input{max-width:100%}[hidden]{display:none!important}
-@media(max-width:980px){.grid{grid-template-columns:1fr}article,section{min-height:auto;padding:24px}header span{display:none}header b{font-size:26px}header{gap:8px}header label{font-size:14px;padding:8px}.tools p{margin:0}footer{flex-wrap:wrap}#numbers strong{font-size:25px}#numbers div{padding:10px}section h2{font-size:25px}blockquote{font-size:21px}h1{font-size:33px}}
-</style>
-<main>
-<header><svg width="48" height="48" viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"><path d="M3 11v10m6-15v20m6-22v15m6-12v7"/><path stroke="#ffda91" d="m16 24 4 4 10-13"/></svg><b>Samjhauta</b><span>Understand before you sign</span><label for="file">↑ Upload draft</label><input hidden id="file" type="file" accept="image/jpeg,image/png,application/pdf"></header>
-<div class="grid">
-<article><small id="name">Fictional draft &nbsp; / &nbsp; English</small><h1>Wage settlement<br>agreement</h1><hr><small id="clause">Clause 3 &nbsp; / &nbsp; Payment terms</small><blockquote id="quote"></blockquote><div id="law"></div></article>
-<section aria-live="polite"><small id="status"></small><div id="wave" class="wave"></div><div id="numbers" hidden></div><h2 id="ta" lang="ta"></h2><p id="translation"></p><div id="prompt"></div></section>
-</div>
-<div class="tools"><button class="primary" id="demo">▶ Play Tamil demo</button><button id="listen">Listen to question</button><button id="record">Record answer</button><button id="type">Type answer</button><button id="explain" hidden>Hear explanation</button><p>English → தமிழ்</p></div>
-<p id="message" role="status"></p>
-<footer><span>For discussion with a lawyer. This tool cannot certify consent or advise you to sign.</span><span id="privacy">Fictional sample · Synthetic reply</span></footer>
-</main><script type="module" src="/app.js"></script></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Samjhauta | Understand before you sign</title>
+    <meta
+      name="description"
+      content="Review a draft agreement and explain its terms in Tamil, Hindi or English."
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
